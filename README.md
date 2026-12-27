@@ -1,3 +1,5 @@
+<img src="https://aiaiowe.uk/img/sensor-mark.svg" width="72" alt="AIAIOWE Sensor logo">
+
 # aiaiowe/homebrew-tap
 
 The Homebrew tap for the [AIAIOWE sensor](https://github.com/aiaiowe/sensor).
